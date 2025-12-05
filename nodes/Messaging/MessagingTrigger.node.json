@@ -1,0 +1,9 @@
+{
+    "node": "MessagingTrigger",
+    "name": "Messaging OnMessage Trigger",
+    "icon": "file:messaging.svg",
+    "type": "n8n-nodes-codecraft.messsaging",
+    "group": ["trigger"],
+    "version": 1
+  }
+  
